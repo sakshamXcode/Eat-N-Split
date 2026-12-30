@@ -10,6 +10,22 @@
 - Split one bill at a time. The friend's part is worked out for you
 - Red when you owe, green when they owe you
 
+## How it works
+
+One number per friend. Plus or minus says who owes.
+
+<a href=".github/flow.svg"><picture><source media="(max-width: 600px)" srcset=".github/flow-phone.svg"><img src=".github/flow.svg" width="100%" alt="How Eat N Split works: Pick a friend, then Bill and your part, then The rest is theirs, then Who paid, then New balance"></picture></a>
+
+<details><summary>The same steps in words, with the files that do them</summary>
+
+1. **Pick a friend.** Or add a new one. <sub>you</sub> [`App.js`](src/App.js)
+2. **Bill and your part.** Two numbers. <sub>you</sub> [`App.js`](src/App.js)
+3. **The rest is theirs.** Bill minus your part. <sub>React</sub> [`App.js`](src/App.js)
+4. **Who paid?** Decides plus or minus. <sub>you</sub> [`App.js`](src/App.js)
+5. **New balance.** Green: they owe you, red: you owe. <sub>State</sub> [`App.js`](src/App.js) → step 1 (next dinner)
+
+</details>
+
 ## Built with
 
 React, with state kept in one place and passed down. No other libraries, which makes it a good first project to read: everything is in [`src/App.js`](src/App.js).
